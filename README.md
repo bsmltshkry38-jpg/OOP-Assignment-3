@@ -2,7 +2,7 @@
 
 ## CS213: Object Oriented Programming
 * Assignment #3 / Project (2026 / 2027) 
-* Instructor: Dr. Mohammad El-Ramly
+* **Instructor:** Dr. Mohammad El-Ramly
 
 ---
 
@@ -20,9 +20,9 @@ This project is a standard C++ implementation of a modular Board Game Suite buil
 ---
 
 ## 📂 Project Components & Structure
-* BoardGame_Framework.h: Core abstract classes and game engine (Board<T>, Player<T>, UI<T>, ConsoleUI<T>, GameEngine<T>).
-* main.cpp: Unified console entry point and game/player selection menu connecting all team games.
-* Individual Games:
+* **BoardGame_Framework.h:** Core abstract classes and game engine (Board<T>, Player<T>, UI<T>, ConsoleUI<T>, GameEngine<T>).
+* **main.cpp:** Unified console entry point and game/player selection menu connecting all team games.
+* **Individual Games:**
   1. SUS
   2. Four-in-a-row
   3. 5x5 Tic Tac Toe
@@ -31,11 +31,13 @@ This project is a standard C++ implementation of a modular Board Game Suite buil
   6. Diamond Tic-Tac-Toe
   7. 4x4 Tic-Tac-Toe
   8. Pyramid Tic-Tac-Toe
-* Group Games:
+* **Group Games:**
+ 
   9. Numerical Tic-Tac-Toe
   10. Memory Tic-Tac-Toe
   11. Infinity Tic-Tac-Toe
-* GUI & Smart AI: Windows GUI implementation (*-Windows.cpp / GUI entry) and smart AI players for individual games.
+* **GUI & Smart AI:**
+  Windows GUI implementation (*-Windows.cpp / GUI entry) and smart AI players for individual games.
 
 ---
 
